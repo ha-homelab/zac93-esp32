@@ -63,7 +63,7 @@ jobs:
           echo 'Publishing the installer requires publishing the matching release assets.' >&2
           exit 1
       - name: Harden runner
-        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
         with:
           egress-policy: audit
       - name: Check out exact source
@@ -190,8 +190,8 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/esp-web-installer.yml@1e30b8c8224d1acff43c9295f87143173bbef1c1 # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/esp-web-installer.yml@56c460628c0dd15f8cf57fbbeb3b7885ce596374 # main
     with:
-      toolkit-ref: 1e30b8c8224d1acff43c9295f87143173bbef1c1
+      toolkit-ref: 56c460628c0dd15f8cf57fbbeb3b7885ce596374
       artifact-name: web-firmware-run-${{ github.run_id }}-attempt-${{ github.run_attempt }}
       deploy: ${{ github.event_name == 'workflow_dispatch' && inputs.deploy && inputs.publish }}
