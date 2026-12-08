@@ -30,3 +30,5 @@ secrets.yml
 .DS_Store
 local/
 A*S.md
+
+AGENTS.md
