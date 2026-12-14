@@ -190,8 +190,8 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/esp-web-installer.yml@aa4f5daee68fde20214dfbb14ffa0692575ac582 # main
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/esp-web-installer.yml@2cdf603f9933740252f038af4218c2a2547aa6a3 # main
     with:
-      toolkit-ref: aa4f5daee68fde20214dfbb14ffa0692575ac582
+      toolkit-ref: 2cdf603f9933740252f038af4218c2a2547aa6a3
       artifact-name: web-firmware-run-${{ github.run_id }}-attempt-${{ github.run_attempt }}
       deploy: ${{ github.event_name == 'workflow_dispatch' && inputs.deploy && inputs.publish }}
