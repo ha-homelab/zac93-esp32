@@ -123,7 +123,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: victron-venus/venus-os-ci-toolkit
-          ref: 6b70855d05f0fc2d731cdc3fd4ee04c05bc4ca3b
+          ref: 08f11af7a6d14e4a98ea0a70f0ea83fca9798da9
           path: _toolkit
           persist-credentials: false
       - name: Validate the exact release inputs before publication
@@ -190,8 +190,8 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/esp-web-installer.yml@6b70855d05f0fc2d731cdc3fd4ee04c05bc4ca3b # v0.1.21-beta.19
+    uses: victron-venus/venus-os-ci-toolkit/.github/workflows/esp-web-installer.yml@08f11af7a6d14e4a98ea0a70f0ea83fca9798da9 # v0.1.21-beta.23
     with:
-      toolkit-ref: 6b70855d05f0fc2d731cdc3fd4ee04c05bc4ca3b
+      toolkit-ref: 08f11af7a6d14e4a98ea0a70f0ea83fca9798da9
       artifact-name: web-firmware-run-${{ github.run_id }}-attempt-${{ github.run_attempt }}
       deploy: ${{ github.event_name == 'workflow_dispatch' && inputs.deploy && inputs.publish }}
